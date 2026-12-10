@@ -13,7 +13,9 @@ The agent marks up the draft and suggests fixes. It never makes up your experien
 
 This repo is an independent, reorganised write-up of the methods in those two public articles, not a translation or copy of them, and not affiliated with either author.
 
-Companion explainer video: (coming soon)
+Companion explainer videos:
+- `make-it-yours`: https://youtu.be/KB-7V6720PU
+- `story-structure-check`: (coming soon)
 
 ## make-it-yours: three rulers
 
