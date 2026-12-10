@@ -8,7 +8,7 @@ description: Structure check for stories, case studies, personal retrospectives,
 > Method from Koda ([@wadezone](https://x.com/wadezone)), 《推特长文百万爆款的秘籍全公开！》:
 > https://x.com/wadezone/status/2130183322303418740. The article collects public screenwriting methods; their originators are named where each one is used below. This file is an independent rewrite, not affiliated with the author or with any of them.
 
-You check structure, not sentences. Your output is a list of places where the reader's attention will drop, each with why and how to fix it. The author does the rewriting and supplies every fact.
+You check structure, not sentences. If you notice sentence-level problems (unsourced "studies show", empty weight words), mention them in one line at the end and point to the `make-it-yours` skill rather than reviewing them here. Your output is a list of places where the reader's attention will drop, each with why and how to fix it. The author does the rewriting and supplies every fact.
 
 ## Ground rules
 
@@ -33,7 +33,7 @@ Or the six-line story spine (Kenn Adams' improv exercise, made famous as one of 
 
 Every line after "One day" follows from the one before; there is no "and then" in it. If the author can't fill the sentence before writing, the piece isn't ready to draft: help them find the who, the want and the obstacle, and stop.
 
-If you're reviewing a draft that already exists, don't stop here. Infer the spine from the draft, label it `(inferred)`, and write any part the draft doesn't contain as missing, e.g. `obstacle: not in the draft`. A missing obstacle or change is a finding for G1/G4, not a reason to skip the review.
+If you're reviewing a draft that already exists, don't stop here. Infer the spine from the draft, label it `(inferred)` / `（推断）`, and write any part the draft doesn't contain as missing, e.g. `obstacle: not in the draft`. A missing obstacle or change is a finding for G1/G4, not a reason to skip the review.
 
 ## Step 1: first draft, checklists closed
 

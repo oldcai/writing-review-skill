@@ -35,7 +35,7 @@ If the draft has no claim, or a different claim in every section, that is the fi
 
 ## Step 1: three rulers, paragraph by paragraph
 
-Number the paragraphs (P1, P2, …) and run every paragraph past all three.
+Number the body paragraphs (P1, P2, …; the title and headings don't count) and run every paragraph past all three.
 
 ### Ruler 1: the swap test (filler)
 
