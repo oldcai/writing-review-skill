@@ -17,7 +17,7 @@ This repo is an independent, reorganised write-up of the methods in those three 
 Companion explainer videos:
 - `make-it-yours`: https://youtu.be/KB-7V6720PU
 - `story-structure-check`: (coming soon)
-- `short-video-five-step-review`: (coming soon)
+- `short-video-five-step-review`: https://youtu.be/xC7hW-iKIEg
 
 ## make-it-yours: three rulers
 
