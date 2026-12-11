@@ -16,7 +16,7 @@ agent 只批注、给改法，不替你编经历、数字或出处：只有你�
 
 配套讲解视频：
 - `make-it-yours`：https://youtu.be/KB-7V6720PU
-- `story-structure-check`：（即将上线）
+- `story-structure-check`：https://youtu.be/RJUyTIm_s-4
 - `short-video-five-step-review`：https://youtu.be/xC7hW-iKIEg
 
 ## make-it-yours：三把尺子
