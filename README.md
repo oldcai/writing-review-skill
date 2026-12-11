@@ -2,7 +2,7 @@ English | [简体中文](README.zh-CN.md)
 
 # writing-review-skill
 
-Two review passes for a finished draft, whether you wrote it or an AI drafted it: **`make-it-yours`** checks whether each paragraph says something only you could say, and **`story-structure-check`** checks whether the piece is built so a reader keeps going.
+Three review passes for a finished draft, whether you wrote it or an AI drafted it: **`make-it-yours`** checks whether each paragraph says something only you could say, **`story-structure-check`** checks whether the piece is built so a reader keeps going, and **`short-video-five-step-review`** checks a short-video script for the places where a viewer will scroll away.
 
 The agent marks up the draft and suggests fixes. It never makes up your experiences, numbers or sources: whatever only you can supply comes back as a line starting **"You need to add:"** (「需要你补：」 for Chinese drafts).
 
@@ -10,12 +10,14 @@ The agent marks up the draft and suggests fixes. It never makes up your experien
 |---|---|---|
 | `make-it-yours` | one reader and one arguable claim; filler, fake reasoning and vague wording, paragraph by paragraph | Addy Osmani, "Good writing, with or without an agent": https://x.com/addyosmani/status/2130198795678015606 |
 | `story-structure-check` | the spine in one sentence; five gates on opening, joins, turns, the hesitation and the price, and what each section changes | Koda ([@wadezone](https://x.com/wadezone)), 《推特长文百万爆款的秘籍全公开！》: https://x.com/wadezone/status/2130183322303418740 (which collects public methods by Trey Parker, the Pixar story spine, Dan Harmon, Christopher Vogler, David Mamet and others) |
+| `short-video-five-step-review` | a 15-90 second video script: the five steps a viewer goes through (stop, stay, feel, finish, send), with the place where they scroll away and one thing to fix first | Tuan Le ([@tuanle](https://x.com/tuanle)), "A Masterclass On The Psychology Behind Addictive Storytelling": https://x.com/tuanle/status/2127094045239566601 |
 
-This repo is an independent, reorganised write-up of the methods in those two public articles, not a translation or copy of them, and not affiliated with either author.
+This repo is an independent, reorganised write-up of the methods in those three public articles, not a translation or copy of them, and not affiliated with any of the authors.
 
 Companion explainer videos:
 - `make-it-yours`: https://youtu.be/KB-7V6720PU
 - `story-structure-check`: (coming soon)
+- `short-video-five-step-review`: (coming soon)
 
 ## make-it-yours: three rulers
 
@@ -45,6 +47,20 @@ Then a short pass on the whole piece (opening, flow, stance, ending) and a remin
 
 `skills/story-structure-check/references/rewrite-examples.md` has worked examples written for this repo: a short post rewritten from "and then" into "but / so", a case study before and after the author filled in the missing hesitation and price, and a long outline with a middle turn.
 
+## short-video-five-step-review: the five steps a viewer goes through
+
+Give the agent a short-video script, shot list or voice-over. It names the format the video uses, then checks five steps in order and reports `PASS` / `FAIL` / `NEED INPUT` for each, with the shot where viewers will scroll away and a fix. It ends with one line: the single place to fix first.
+
+| Step | Question |
+|---|---|
+| S1 Stop | Is this a format viewers already know, with at least one thing they can't guess? |
+| S2 Stay | Is the product kept out of the hook? Does the first 2 seconds open a question and answer where am I, who is this, and why trust them? |
+| S3 Feel | Can you picture every line with your eyes closed? Is it about the viewer's life rather than the product's features? |
+| S4 Finish | Does every shot add something new? Does the ending pay off what the opening set up? |
+| S5 Send | Can the video be retold in one sentence? Is the emotion strong? What does the person who shares it get to say about themselves? |
+
+It never invents your results, numbers or credentials, and it doesn't promise views: it's a checklist. For selling videos it reminds you to check effect, comparison and price claims against the platform's rules and local advertising law.
+
 ## What's in the repo
 
 ```
@@ -55,6 +71,8 @@ skills/
   story-structure-check/
     SKILL.md                       spine, drafting rule, five gates, report format
     references/rewrite-examples.md before/after rewrites
+  short-video-five-step-review/
+    SKILL.md                       format line, five steps (S1-S5), report format with one "fix first"
 ```
 
 ## Install
@@ -70,11 +88,11 @@ git clone https://github.com/oldcai/writing-review-skill ~/writing-review-skill
 ```bash
 # global
 mkdir -p ~/.claude/skills
-cp -R ~/writing-review-skill/skills/make-it-yours ~/writing-review-skill/skills/story-structure-check ~/.claude/skills/
+cp -R ~/writing-review-skill/skills/make-it-yours ~/writing-review-skill/skills/story-structure-check ~/writing-review-skill/skills/short-video-five-step-review ~/.claude/skills/
 
 # or just the current project
 mkdir -p .claude/skills
-cp -R ~/writing-review-skill/skills/make-it-yours ~/writing-review-skill/skills/story-structure-check .claude/skills/
+cp -R ~/writing-review-skill/skills/make-it-yours ~/writing-review-skill/skills/story-structure-check ~/writing-review-skill/skills/short-video-five-step-review .claude/skills/
 ```
 
 **Google Antigravity:** put the skills in your workspace's `.agents/skills/`.
@@ -82,10 +100,10 @@ cp -R ~/writing-review-skill/skills/make-it-yours ~/writing-review-skill/skills/
 ```bash
 cd ~/my-writing        # replace with your workspace
 mkdir -p .agents/skills
-cp -R ~/writing-review-skill/skills/make-it-yours ~/writing-review-skill/skills/story-structure-check .agents/skills/
+cp -R ~/writing-review-skill/skills/make-it-yours ~/writing-review-skill/skills/story-structure-check ~/writing-review-skill/skills/short-video-five-step-review .agents/skills/
 ```
 
-Then open a new conversation and ask "Which skills are loaded?" to confirm both are there.
+Then open a new conversation and ask "Which skills are loaded?" to confirm all three are there.
 
 ## Getting started
 
@@ -93,9 +111,10 @@ Put your draft in the workspace (or paste it) and say:
 
 - "Use make-it-yours to review `draft.md`. The reader is <who>."
 - "Run story-structure-check on `draft.md`."
+- "Review this video script with short-video-five-step-review." Paste the script or shot list.
 - Before you write: "Help me pin the claim and the spine for a piece about <topic>." The agent helps you fill the two lines and stops.
 
-The skill files are in English; the agent talks to you in your language and quotes your draft in its own language. Running both is fine: structure first if the piece is a story or a case study, then `make-it-yours` on the result.
+The skill files are in English; the agent talks to you in your language and quotes your draft in its own language. Running more than one is fine: structure first if the piece is a story or a case study, then `make-it-yours` on the result. For a video script, run `short-video-five-step-review`, then `make-it-yours` on the lines.
 
 ## Limitations
 
